@@ -1,0 +1,14 @@
+# Configuration for NuclioVision demo
+# Simplified configuration for demonstration purposes
+
+# Model configuration
+model:
+  name: "NuclioVision-SAM-H"  # Model architecture
+  patch_size: 1024        # Input patch size
+  num_classes: 6          # Number of nuclei classes
+  vit_type: "SAM-H"      # ViT encoder type
+
+# Inference configuration
+inference:
+  batch_size: 1           # Batch size for inference
+  gpu_id: 0               # GPU ID to use
